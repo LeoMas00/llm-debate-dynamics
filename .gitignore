@@ -1,0 +1,42 @@
+# Local environment files
+.env
+*.env
+!.env.example
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated experiment artifacts
+square/logs/
+square/outputs/
+square/analysis/
+square/results/
+square/model_summary.txt
+triangle/logs/
+triangle/outputs/
+triangle/analysis/
+triangle/results/
+triangle/model_summary.txt
+
+# Local notebooks and checkpoints
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
